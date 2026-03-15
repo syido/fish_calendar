@@ -46,8 +46,9 @@ class VersionBox(QDialog):
         column.addWidget(center(QLabel("由 syido 用 ❤️ 制作")))
         
         column.addStretch()
-        version_info = center(WithFont(QLabel(f'1.0.0 · 2025.9.19'), AppUIStyle.Font.small))
+        version_info = center(WithFont(QLabel(f'1.0.1* · 2026.3.15 · {AppInfo.limit_data}'), AppUIStyle.Font.small))
         version_info.setStyleSheet("color: #8d8d8d;")
+        version_info.setOpenExternalLinks(True)
         column.addWidget(version_info)
         
         link_info = center(WithFont(QLabel(f'{AppInfo.link} | {AppInfo.license}'), AppUIStyle.Font.small))

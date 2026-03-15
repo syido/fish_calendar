@@ -97,7 +97,11 @@ class AuthManage:
             log("需要先更新缓存")
             return None
         
-        self.flow = self.app.initiate_auth_code_flow(scopes=AppInfo.SCOPES, redirect_uri=AppInfo.REDIRECT_URI)
+        self.flow = self.app.initiate_auth_code_flow(
+            scopes=AppInfo.SCOPES, 
+            redirect_uri=AppInfo.REDIRECT_URI,
+            prompt="select_account"
+        )
         log("获取请求授权链接：")
         log(self.flow["auth_uri"])
         

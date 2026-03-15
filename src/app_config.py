@@ -8,6 +8,7 @@ class AppInfo:
     app_icon = get_resourse("assets/icon_mid.png")
     link = '<a href="https://github.com/syido/fish_calendar">项目地址</a>'
     license = '<a href="https://github.com/syido/fish_calendar/blob/main/docs/LICENSES.md">许可证</a>'
+    limit_data = '<a href="https://github.com/syido/fish_calendar/blob/main/docs/more.md#1-账号无法登录">有效期至2028.3.14</a>'
     cache_path = os.path.join(os.getenv('LOCALAPPDATA'), 'FishCalender')
     port = "717"
     
