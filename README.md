@@ -34,6 +34,9 @@ pyinstaller main.py --version-file version.txt --name "FishCalendar" --noconsole
 
 右键任务栏图标，可将程序设置开机启动（记得将程序的文件夹放在一个合适的的，不会经常移动的位置）。若没有开机启动，请检查任务管理器/启动应用的相关设置。
 
+### 常见问题
+
+你可以在[这里](docs/more.md)查看应用的常见问题。
 
 ## 许可证与致谢
 
